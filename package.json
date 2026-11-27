@@ -1,6 +1,6 @@
 {
   "name": "@bitclaw/outbox",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "MIT",
   "description": "Offline-first outbox: save events locally, deliver them with backoff and idempotency keys when the network returns. SQLite store works with expo-sqlite as-is.",
   "files": [
